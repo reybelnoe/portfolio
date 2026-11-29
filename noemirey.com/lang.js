@@ -30,7 +30,7 @@
     'legal.liabP': 'El contenido se ofrece solo con fines informativos. La titular no garantiza que el sitio esté siempre disponible ni libre de errores, y no se responsabiliza de los daños derivados de su uso ni de los enlaces a sitios web externos.',
     'legal.lawH': 'Legislación aplicable',
     'legal.lawP': 'Estas condiciones se rigen por la legislación española. Cualquier controversia se resolverá ante los juzgados y tribunales competentes conforme a la ley aplicable.',
-    'legal.updated': 'Última actualización: 4 de noviembre de 2026',
+    'legal.updated': 'Última actualización: 29 de noviembre de 2026',
 
     'privacy.title': 'Noemí Rey — Política de privacidad',
     'privacy.h1': 'Política de privacidad',
